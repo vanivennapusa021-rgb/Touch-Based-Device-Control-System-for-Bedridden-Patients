@@ -1,0 +1,2 @@
+# Touch-Based-Device-Control-System-for-Bedridden-Patients
+**Touch-Based Device Control System for Bedridden Patients** is an assistive device that enables patients with limited mobility to control appliances such as lights and fans through touch sensors. The system also includes an emergency alert feature to notify caregivers instantly, improving patient independence, comfort, safety, and quality of life.
